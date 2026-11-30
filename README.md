@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/hpaids86-bot/Python-Code/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/hpaids86-bot/Python-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/hp03-bot/Python-Code/tree/master/0217-contains-duplicate) |
+| [1357-apply-discount-every-n-orders](https://github.com/hp03-bot/Python-Code/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/hp03-bot/Python-Code/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2122-recover-the-original-array](https://github.com/hp03-bot/Python-Code/tree/master/2122-recover-the-original-array) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/hp03-bot/Python-Code/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hp03-bot/Python-Code/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0169-majority-element](https://github.com/hpaids86-bot/Python-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/hp03-bot/Python-Code/tree/master/0217-contains-duplicate) |
+| [1357-apply-discount-every-n-orders](https://github.com/hp03-bot/Python-Code/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/hp03-bot/Python-Code/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2122-recover-the-original-array](https://github.com/hp03-bot/Python-Code/tree/master/2122-recover-the-original-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/hp03-bot/Python-Code/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/hpaids86-bot/Python-Code/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/hp03-bot/Python-Code/tree/master/0225-implement-stack-using-queues) |
+| [1357-apply-discount-every-n-orders](https://github.com/hp03-bot/Python-Code/tree/master/1357-apply-discount-every-n-orders) |
 ## Iterator
 |  |
 | ------- |
